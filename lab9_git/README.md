@@ -1,5 +1,7 @@
 # Лабораторная 9: Git
 
+Оценка 3:
+
 1. Используем git status, чтобы узнать, на какой ветке нахожусь
 
 ![git status](img/image.png)
@@ -51,4 +53,136 @@
 
 ВЕТКИ
 
-1. 
+1. Создадим новую ветку mybranch
+
+![mybranch](mybranch.png)
+
+2. Переключимся на новую ветку и посмотрим статус
+
+![on branch](image-2.png)
+
+Теперь в статусе указывается новая ветка
+
+3. Убедимся, что находимся на новой ветке
+
+![ветка](image-3.png)
+
+4. Создадим файл с моим именем, добавим и закоммитим его
+
+![file1.txt](image-4.png)
+![alt text](image-5.png)
+
+5. Ветка указывает на новый коммит
+
+![branch commit](image-6.png)
+
+6. Переключимся на основную ветку посмотрим историю коммитов
+
+![alt text](image-7.png)
+
+Видим, что в основной ветке нет последнего коммита из новой ветки, т. к. ветки независимы
+
+7. Создадим новый файл и закоммитим
+
+![alt text](image-8.png)
+
+8. Используя git log --oneline --graph --all увидим, что теперь у веток разные коммиты
+
+![alt text](image-9.png)
+
+9. Переключившись в ветку mybranch увидим, что нового файла здесь нет, потому что он был создан и закоммичен в другой ветке
+
+10. Разница между двумя ветками:
+
+![alt text](image-10.png)
+
+11. Добавим отчёт в ветку mybranch, ветку mybranch на удаленный репо
+
+![alt text](Code_NY4fZWcG5b.png)
+![alt text](Code_cZWKuglFyD.png)
+![alt text](Code_bhtHEGoEyy.png)
+
+Оценка 4:
+
+1. Добавим в sort.c функцию main(), в которой будет объявлен массив и вызвана функция сортировки для этого массива
+
+![alt text](Code_hY7PsZ4D5K.png)
+
+git diff:
+![alt text](Code_HY5VuhFueA.png)
+
+git diff --staged пустой, т. к. изменения ещё не добавленны через git add
+
+2. Добавим sort.c в staged командой git add, после чего git diff перестанет показывать изменения в sort.c.
+Это изменение будет отображаться в git diff --staged
+
+![alt text](Code_DWsHSIQdMK.png)
+
+3. Удалим число 0 из массива sort.c
+
+![alt text](Code_DAghENmmov.png)
+
+git diff:
+![alt text](Code_G0WEaiuAVb.png)
+
+git diff --staged:
+![alt text](Code_6xxt7xRaHP.png)
+
+git diff --staged не изменился потому что изменения не были добавлены в staged
+
+4. В git status файл sort.c отображается дважды, потому что сейчас существуют две его версии: одна сохранена в staged, а вторая сделана позже на диске
+
+![alt text](Code_8VoDQyjILV.png)
+
+5. После git restore --staged sort.c, git status показывает только последнее не добавленное в staged изменение
+
+![alt text](Code_Iwab8VZ8YK.png)
+
+6. git log после add и коммита
+
+![alt text](Code_zDQ6PPLdWq.png)
+
+7. Добавим printf() в sort.c:
+
+![alt text](Code_YGGwgusVlX.png) 
+![alt text](Code_4WPF24XISm.png)
+
+8. Запустим git restore sort.c
+
+![alt text](Code_Cpvo5UXC0G.png)
+![alt text](Code_x3NjM931SU.png)
+
+9. Запушим ветку на удаленный репо:
+
+![alt text](Code_S1q5FprlZ0.png)
+
+Ветки и ff-merge
+
+1. Создадим файл greeting.txt, проиндексируем и закомитим
+
+![alt text](Code_yQ3dEgCBSX.png)
+
+2. Добавим слово hello в greeting.txt, проиндексируем и закомитим
+
+![alt text](Code_UXT9c6UJfV.png)
+
+3. Создадим ветку feature/uppercase, переключимся на нее и отредактируем greeting.txt
+
+![alt text](Code_5IbZHqO4H4.png)
+![alt text](Code_kNlFtdFMjy.png)
+
+4. Добавим и закоммитим greeting.txt
+
+![alt text](Code_LT1oNRaTcK.png)
+
+5. git log --oneline --graph --all
+
+![alt text](Code_rI9eFqK5No.png)
+
+6. Переключимся на главную ветку и попробуем вывести содержимое greeting.txt
+
+![alt text](Code_x0SfgjBtic.png)
+
+Ошибка, т. к. в этой ветке нет этого файла
+
+7. 
