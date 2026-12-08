@@ -201,5 +201,16 @@ git diff --staged не изменился потому что изменения
 
 10. Запушим изменения ветки main на удаленный репо
 
-![alt text](Code_lxXFORuMZ0.png)
+![alt text](Code_TxtB5aeHiq.png)
 
+Оценка 5:
+
+1. Создадим ветку branch1 и выполним в ней команду:
+
+![alt text](Code_QT0LijqfmD.png)
+![alt text](Code_LlyN64ELZG.png)
+
+Коммит:
+![alt text](Code_GULOmeFPr8.png)
+
+2. 
