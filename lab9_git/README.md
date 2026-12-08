@@ -185,4 +185,21 @@ git diff --staged не изменился потому что изменения
 
 Ошибка, т. к. в этой ветке нет этого файла
 
-7. 
+7. Объединим ветки и выведем содержимое файла greetings.txt с помощью cat 
+
+![alt text](Code_yRVwRCV300.png)
+![alt text](Code_wVi9bskicg.png)
+
+8. Удалим ветку feature/uppercase
+
+![alt text](Code_31aQFuYJ3H.png)
+
+9. Смержим mybranch в main
+
+![alt text](Code_MlSdDqnEq1.png)
+![alt text](Code_uKFBysGBDh.png)
+
+10. Запушим изменения ветки main на удаленный репо
+
+![alt text](Code_lxXFORuMZ0.png)
+
