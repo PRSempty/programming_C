@@ -213,4 +213,28 @@ git diff --staged не изменился потому что изменения
 Коммит:
 ![alt text](Code_GULOmeFPr8.png)
 
-2. 
+2. Переключимся на главную ветку и выполним команду:
+
+![alt text](Code_XpTsUgVK8I.png)
+![alt text](Code_g4ih7Q7ACH.png)
+
+3. Смержим ветки и получим конфликт:
+
+![alt text](Code_JBFMqqJFRr.png)
+
+git status:
+![alt text](Code_KVOFN0M7rI.png)
+
+4. Посмотрим содержимое файла и исправим конфликт
+
+![alt text](Code_VJdtGt2mPM.png)
+![alt text](Code_QfOMNxlm0s.png)
+![alt text](Code_yljXwPhBgA.png)
+
+5. Произведём слияние и запушим всё
+
+![alt text](Code_MporAjRD7K.png)
+![alt text](Code_o78X0qsVjK.png)
+
+Merge конфликты
+
