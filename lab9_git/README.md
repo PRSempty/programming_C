@@ -166,4 +166,23 @@ git diff --staged не изменился потому что изменения
 
 ![alt text](Code_UXT9c6UJfV.png)
 
-3. 
+3. Создадим ветку feature/uppercase, переключимся на нее и отредактируем greeting.txt
+
+![alt text](Code_5IbZHqO4H4.png)
+![alt text](Code_kNlFtdFMjy.png)
+
+4. Добавим и закоммитим greeting.txt
+
+![alt text](Code_LT1oNRaTcK.png)
+
+5. git log --oneline --graph --all
+
+![alt text](Code_rI9eFqK5No.png)
+
+6. Переключимся на главную ветку и попробуем вывести содержимое greeting.txt
+
+![alt text](Code_x0SfgjBtic.png)
+
+Ошибка, т. к. в этой ветке нет этого файла
+
+7. 
