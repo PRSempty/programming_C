@@ -45,6 +45,7 @@
 11. Так сейчас выглядит status и log
 
 ![status](img/Code_wEXqR5zreX.png) 
+
 ![log](img/Code_wqiXrKKRqk.png)
 
 12. Добавим в stage, закоммитим и запушим в репо
@@ -70,6 +71,7 @@
 4. Создадим файл с моим именем, добавим и закоммитим его
 
 ![file1.txt](img/image-4.png)
+
 ![alt text](img/image-5.png)
 
 5. Ветка указывает на новый коммит
@@ -99,7 +101,9 @@
 11. Добавим отчёт в ветку mybranch, ветку mybranch на удаленный репо
 
 ![alt text](img/Code_NY4fZWcG5b.png)
+
 ![alt text](img/Code_cZWKuglFyD.png)
+
 ![alt text](img/Code_bhtHEGoEyy.png)
 
 Оценка 4:
@@ -109,6 +113,7 @@
 ![alt text](img/Code_hY7PsZ4D5K.png)
 
 git diff:
+
 ![alt text](img/Code_HY5VuhFueA.png)
 
 git diff --staged пустой, т. к. изменения ещё не добавленны через git add
@@ -123,9 +128,11 @@ git diff --staged пустой, т. к. изменения ещё не доба�
 ![alt text](img/Code_DAghENmmov.png)
 
 git diff:
+
 ![alt text](img/Code_G0WEaiuAVb.png)
 
 git diff --staged:
+
 ![alt text](img/Code_6xxt7xRaHP.png)
 
 git diff --staged не изменился потому что изменения не были добавлены в staged
@@ -145,11 +152,13 @@ git diff --staged не изменился потому что изменения
 7. Добавим printf() в sort.c:
 
 ![alt text](img/Code_YGGwgusVlX.png) 
+
 ![alt text](img/Code_4WPF24XISm.png)
 
 8. Запустим git restore sort.c
 
 ![alt text](img/Code_Cpvo5UXC0G.png)
+
 ![alt text](img/Code_x3NjM931SU.png)
 
 9. Запушим ветку на удаленный репо:
@@ -169,6 +178,7 @@ git diff --staged не изменился потому что изменения
 3. Создадим ветку feature/uppercase, переключимся на нее и отредактируем greeting.txt
 
 ![alt text](img/Code_5IbZHqO4H4.png)
+
 ![alt text](img/Code_kNlFtdFMjy.png)
 
 4. Добавим и закоммитим greeting.txt
@@ -188,6 +198,7 @@ git diff --staged не изменился потому что изменения
 7. Объединим ветки и выведем содержимое файла greetings.txt с помощью cat 
 
 ![alt text](img/Code_yRVwRCV300.png)
+
 ![alt text](img/Code_wVi9bskicg.png)
 
 8. Удалим ветку feature/uppercase
@@ -197,6 +208,7 @@ git diff --staged не изменился потому что изменения
 9. Смержим mybranch в main
 
 ![alt text](img/Code_MlSdDqnEq1.png)
+
 ![alt text](img/Code_uKFBysGBDh.png)
 
 10. Запушим изменения ветки main на удаленный репо
@@ -208,14 +220,17 @@ git diff --staged не изменился потому что изменения
 1. Создадим ветку branch1 и выполним в ней команду:
 
 ![alt text](img/Code_QT0LijqfmD.png)
+
 ![alt text](img/Code_LlyN64ELZG.png)
 
 Коммит:
+
 ![alt text](img/Code_GULOmeFPr8.png)
 
 2. Переключимся на главную ветку и выполним команду:
 
 ![alt text](img/Code_XpTsUgVK8I.png)
+
 ![alt text](img/Code_g4ih7Q7ACH.png)
 
 3. Смержим ветки и получим конфликт:
@@ -223,17 +238,21 @@ git diff --staged не изменился потому что изменения
 ![alt text](img/Code_JBFMqqJFRr.png)
 
 git status:
+
 ![alt text](img/Code_KVOFN0M7rI.png)
 
 4. Посмотрим содержимое файла и исправим конфликт
 
 ![alt text](img/Code_VJdtGt2mPM.png)
+
 ![alt text](img/Code_QfOMNxlm0s.png)
+
 ![alt text](img/Code_yljXwPhBgA.png)
 
 5. Произведём слияние и запушим всё
 
 ![alt text](img/Code_MporAjRD7K.png)
+
 ![alt text](img/Code_o78X0qsVjK.png)
 
 Merge конфликты
@@ -242,6 +261,7 @@ Merge конфликты
 base.py, проиндексируем и закоммитим
 
 ![alt text](img/Code_8wHBUg2LIu.png)
+
 ![alt text](img/Code_1IBsLJmsGS.png)
 
 2. Создадим новую ветку Mergesort-Impl
@@ -251,16 +271,21 @@ base.py, проиндексируем и закоммитим
 3. Содержимое файла mergesort.py заменим на код из righty.py
 
 ![alt text](img/Code_A6TPbD7MG2.png)
+
 ![alt text](img/Code_SRgFewVyC8.png)
 
 4. Переключаемся на master и меняем все содержимое mergesort.py на lefty.py
 
 ![alt text](img/Code_RpCrr4b9q9.png)
+
 ![alt text](img/Code_ylr8MJ2yso.png)
 
 git log --oneline –graph:
+
 ![alt text](img/Code_hVmalW5zH8.png)
+
 git branch:
+
 ![alt text](img/Code_jBw2uHHk36.png)
 
 5. Смержим, исправим конфликты, запушим
